@@ -3,6 +3,10 @@
 Atomic Embers Decayed is the Minecraft 1.20.1 rewrite of Atomic Embers. It is
 a nuclear alchemy expansion for Embers Rekindled.
 
+> **Status:** alpha test build. Back up important worlds before testing.
+
+[Download test builds from GitHub Releases.](https://github.com/ShioryHAQ0/AtomicEmbersDecayed/releases)
+
 ## Development baseline
 
 - Minecraft 1.20.1
