@@ -1,0 +1,4 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "atomicembers:blocks/reactor_member"
+}

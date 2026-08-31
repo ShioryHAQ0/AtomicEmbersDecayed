@@ -1,0 +1,6 @@
+{
+  "fluid": "atomicembers:hot_red_salt",
+  "radiation_per_bucket": 0.111,
+  "reactivity": 1.0,
+  "specific_heat_capacity": 1.0
+}

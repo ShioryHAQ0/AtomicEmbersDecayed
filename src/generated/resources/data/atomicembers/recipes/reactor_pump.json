@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "embers:mechanical_pump"
+    },
+    "U": {
+      "tag": "atomicembers:interchangeable/uranium_plates"
+    }
+  },
+  "pattern": [
+    " U ",
+    "UP ",
+    " U "
+  ],
+  "result": {
+    "item": "atomicembers:reactor_pump"
+  },
+  "show_notification": true
+}

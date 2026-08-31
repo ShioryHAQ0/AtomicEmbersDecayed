@@ -1,0 +1,6 @@
+{
+  "fluid": "atomicembers:enriched_uranium_flowing",
+  "radiation_per_bucket": 6.0E-4,
+  "reactivity": 0.0,
+  "specific_heat_capacity": 0.0
+}

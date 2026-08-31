@@ -1,0 +1,40 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "forge:mod_loaded",
+            "modid": "aetherworks"
+          }
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "key": {
+          "C": {
+            "item": "minecraft:compass"
+          },
+          "L": {
+            "tag": "forge:ingots/lead"
+          },
+          "P": {
+            "item": "minecraft:paper"
+          }
+        },
+        "pattern": [
+          "C",
+          "P",
+          "L"
+        ],
+        "result": {
+          "item": "atomicembers:heat_dial"
+        },
+        "show_notification": true
+      }
+    }
+  ]
+}

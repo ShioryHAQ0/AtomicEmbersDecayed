@@ -1,0 +1,34 @@
+{
+  "type": "embers:alchemy",
+  "aspects": [
+    {
+      "tag": "embers:aspectus/dawnstone"
+    },
+    {
+      "tag": "embers:aspectus/copper"
+    },
+    {
+      "tag": "embers:aspectus/silver"
+    }
+  ],
+  "inputs": [
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "minecraft:glistering_melon_slice"
+    },
+    {
+      "item": "embers:glimmer_crystal"
+    },
+    {
+      "item": "atomicembers:golden_daisy"
+    }
+  ],
+  "output": {
+    "item": "atomicembers:rune_idunns_apple"
+  },
+  "tablet": {
+    "item": "atomicembers:gem_radiant"
+  }
+}

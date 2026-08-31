@@ -1,0 +1,34 @@
+{
+  "type": "embers:alchemy",
+  "aspects": [
+    {
+      "tag": "embers:aspectus/silver"
+    },
+    {
+      "tag": "embers:aspectus/dawnstone"
+    },
+    {
+      "tag": "embers:aspectus/lead"
+    }
+  ],
+  "inputs": [
+    {
+      "item": "embers:fluid_dial"
+    },
+    {
+      "tag": "forge:glass"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:glowstone"
+    }
+  ],
+  "output": {
+    "item": "atomicembers:rune_tychos_quadrant"
+  },
+  "tablet": {
+    "item": "atomicembers:gem_radiant"
+  }
+}

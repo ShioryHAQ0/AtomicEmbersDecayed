@@ -1,0 +1,16 @@
+{
+  "type": "embers:stamping",
+  "fluid": {
+    "amount": 90,
+    "fluid": "embers:molten_uranium"
+  },
+  "input": {
+    "item": "embers:ember_shard"
+  },
+  "output": {
+    "item": "atomicembers:aspectus_uranium"
+  },
+  "stamp": {
+    "item": "embers:plate_stamp"
+  }
+}

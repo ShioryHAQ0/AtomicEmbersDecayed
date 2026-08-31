@@ -1,0 +1,29 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "aetherworks"
+        }
+      ],
+      "recipe": {
+        "type": "aetherworks:metal_forming",
+        "craft_time": 300,
+        "fluid": {
+          "amount": 4,
+          "fluid": "atomicembers:depleted_red_salt"
+        },
+        "input": {
+          "item": "embers:ember_shard"
+        },
+        "match_exactly": false,
+        "output": {
+          "item": "atomicembers:shard_transuranium"
+        },
+        "temperature": 0
+      }
+    }
+  ]
+}

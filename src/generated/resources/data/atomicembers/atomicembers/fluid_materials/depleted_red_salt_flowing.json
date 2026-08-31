@@ -1,0 +1,6 @@
+{
+  "fluid": "atomicembers:depleted_red_salt_flowing",
+  "radiation_per_bucket": 11.1,
+  "reactivity": 1.0,
+  "specific_heat_capacity": 1.0
+}

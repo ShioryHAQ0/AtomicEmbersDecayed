@@ -1,0 +1,10 @@
+{
+  "values": [
+    "atomicembers:red_salt",
+    "atomicembers:red_salt_flowing",
+    "atomicembers:hot_red_salt",
+    "atomicembers:hot_red_salt_flowing",
+    "atomicembers:depleted_red_salt",
+    "atomicembers:depleted_red_salt_flowing"
+  ]
+}

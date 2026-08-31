@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=east,formed=false": {
+      "model": "atomicembers:block/old_mech_core"
+    },
+    "facing=east,formed=true": {
+      "model": "atomicembers:block/reactor_member_formed"
+    },
+    "facing=north,formed=false": {
+      "model": "atomicembers:block/old_mech_core"
+    },
+    "facing=north,formed=true": {
+      "model": "atomicembers:block/reactor_member_formed"
+    },
+    "facing=south,formed=false": {
+      "model": "atomicembers:block/old_mech_core"
+    },
+    "facing=south,formed=true": {
+      "model": "atomicembers:block/reactor_member_formed"
+    },
+    "facing=west,formed=false": {
+      "model": "atomicembers:block/old_mech_core"
+    },
+    "facing=west,formed=true": {
+      "model": "atomicembers:block/reactor_member_formed"
+    }
+  }
+}

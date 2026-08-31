@@ -1,0 +1,42 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "aetherworks"
+        }
+      ],
+      "recipe": {
+        "type": "atomicembers:centrifuge",
+        "duration": 200,
+        "inputs": [
+          {
+            "amount": 4,
+            "fluid": "atomicembers:pre_enriched_uranium"
+          },
+          {
+            "amount": 3,
+            "fluid": "aetherworks:aether_gas"
+          }
+        ],
+        "main_output": {
+          "amount": 1,
+          "fluid": "atomicembers:enriched_uranium"
+        },
+        "priority": 100,
+        "secondary_outputs": [
+          {
+            "amount": 3,
+            "fluid": "atomicembers:uranium_238"
+          },
+          {
+            "amount": 2,
+            "fluid": "aetherworks:aether_gas_impure"
+          }
+        ]
+      }
+    }
+  ]
+}

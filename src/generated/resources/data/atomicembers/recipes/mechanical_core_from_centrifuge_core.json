@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "atomicembers:centrifuge_core"
+    }
+  ],
+  "result": {
+    "item": "embers:mechanical_core"
+  }
+}

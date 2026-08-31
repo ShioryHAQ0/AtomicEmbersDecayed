@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_geologic_separator": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "embers:geologic_separator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "atomicembers:inverted_geo_separator"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_geologic_separator",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "atomicembers:inverted_geo_separator"
+    ]
+  },
+  "sends_telemetry_event": false
+}

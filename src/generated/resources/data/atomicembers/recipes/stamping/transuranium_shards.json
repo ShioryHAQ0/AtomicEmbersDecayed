@@ -1,0 +1,11 @@
+{
+  "type": "embers:stamping",
+  "input": {
+    "item": "atomicembers:crystal_transuranium"
+  },
+  "output": {
+    "count": 4,
+    "item": "atomicembers:shard_transuranium"
+  },
+  "stamp": []
+}

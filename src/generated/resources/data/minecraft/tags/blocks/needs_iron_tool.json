@@ -1,0 +1,17 @@
+{
+  "values": [
+    "atomicembers:block_uranium",
+    "atomicembers:block_uranium_238",
+    "atomicembers:sheetmetal_uranium",
+    "atomicembers:sheetmetal_uranium_238",
+    "atomicembers:ore_uranium",
+    "atomicembers:ore_quartz_granite",
+    "atomicembers:centrifuge_core",
+    "atomicembers:geo_separator_inverted",
+    "atomicembers:reactor_input",
+    "atomicembers:reactor_output",
+    "atomicembers:reactor_member",
+    "atomicembers:reactor_pump",
+    "atomicembers:heat_dial"
+  ]
+}

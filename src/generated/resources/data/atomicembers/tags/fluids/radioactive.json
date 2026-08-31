@@ -1,0 +1,16 @@
+{
+  "values": [
+    "atomicembers:pre_enriched_uranium",
+    "atomicembers:pre_enriched_uranium_flowing",
+    "atomicembers:enriched_uranium",
+    "atomicembers:enriched_uranium_flowing",
+    "atomicembers:red_salt",
+    "atomicembers:red_salt_flowing",
+    "atomicembers:hot_red_salt",
+    "atomicembers:hot_red_salt_flowing",
+    "atomicembers:depleted_red_salt",
+    "atomicembers:depleted_red_salt_flowing",
+    "embers:molten_uranium",
+    "embers:flowing_molten_uranium"
+  ]
+}

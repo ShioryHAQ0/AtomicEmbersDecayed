@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "embers:ember_activator"
+    },
+    "C": {
+      "tag": "forge:ingots/copper"
+    },
+    "U": {
+      "tag": "atomicembers:interchangeable/uranium_ingots"
+    }
+  },
+  "pattern": [
+    "CUC",
+    "UAU",
+    "CUC"
+  ],
+  "result": {
+    "item": "atomicembers:rtg"
+  },
+  "show_notification": true
+}

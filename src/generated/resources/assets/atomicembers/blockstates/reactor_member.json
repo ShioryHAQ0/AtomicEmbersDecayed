@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "atomicembers:block/reactor_member_formed"
+    }
+  }
+}

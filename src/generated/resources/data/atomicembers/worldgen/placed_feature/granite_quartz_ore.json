@@ -1,0 +1,6 @@
+{
+  "feature": "atomicembers:granite_quartz_ore",
+  "placement": [
+    { "type": "minecraft:biome" }
+  ]
+}

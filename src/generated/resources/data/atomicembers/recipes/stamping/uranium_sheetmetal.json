@@ -1,0 +1,10 @@
+{
+  "type": "embers:stamping",
+  "input": {
+    "tag": "forge:plates/uranium"
+  },
+  "output": {
+    "item": "atomicembers:sheetmetal_uranium"
+  },
+  "stamp": []
+}

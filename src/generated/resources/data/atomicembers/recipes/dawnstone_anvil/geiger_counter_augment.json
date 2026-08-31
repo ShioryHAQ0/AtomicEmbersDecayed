@@ -1,0 +1,16 @@
+{
+  "type": "embers:tool_augment",
+  "augment": "atomicembers:geiger_counter",
+  "input": {
+    "item": "atomicembers:geiger_counter"
+  },
+  "tool": {
+    "type": "embers:has_augment",
+    "augment": "atomicembers:geiger_counter",
+    "base": {
+      "tag": "embers:augmentables/armors/helmets"
+    },
+    "inverted": true,
+    "level": 1
+  }
+}

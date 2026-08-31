@@ -1,0 +1,7 @@
+{
+  "type": "embers:ember_activation",
+  "ember": 16000,
+  "input": {
+    "item": "atomicembers:crystal_transuranium"
+  }
+}

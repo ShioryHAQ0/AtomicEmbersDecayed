@@ -1,0 +1,45 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "forge:mod_loaded",
+            "modid": "aetherworks"
+          }
+        }
+      ],
+      "recipe": {
+        "type": "atomicembers:centrifuge",
+        "duration": 1200,
+        "inputs": [
+          {
+            "amount": 100,
+            "fluid": "atomicembers:hot_red_salt"
+          },
+          {
+            "amount": 2,
+            "fluid": "embers:molten_electrum"
+          }
+        ],
+        "main_output": {
+          "amount": 99,
+          "fluid": "atomicembers:red_salt"
+        },
+        "priority": 100,
+        "secondary_outputs": [
+          {
+            "amount": 1,
+            "fluid": "atomicembers:depleted_red_salt"
+          },
+          {
+            "amount": 4,
+            "fluid": "atomicembers:radiance"
+          }
+        ]
+      }
+    }
+  ]
+}

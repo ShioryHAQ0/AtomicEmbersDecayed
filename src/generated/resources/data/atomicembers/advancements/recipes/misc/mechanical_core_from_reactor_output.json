@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_reactor_output": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "atomicembers:reactor_output"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "atomicembers:mechanical_core_from_reactor_output"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_reactor_output",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "atomicembers:mechanical_core_from_reactor_output"
+    ]
+  },
+  "sends_telemetry_event": false
+}

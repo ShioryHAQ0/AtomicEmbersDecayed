@@ -1,0 +1,10 @@
+{
+  "type": "embers:melting",
+  "input": {
+    "item": "atomicembers:uraninite"
+  },
+  "output": {
+    "amount": 20,
+    "fluid": "embers:molten_uranium"
+  }
+}

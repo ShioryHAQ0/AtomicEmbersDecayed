@@ -1,0 +1,34 @@
+{
+  "type": "embers:alchemy",
+  "aspects": [
+    {
+      "tag": "embers:aspectus/iron"
+    },
+    {
+      "tag": "embers:aspectus/lead"
+    },
+    {
+      "tag": "embers:aspectus/uranium"
+    }
+  ],
+  "inputs": [
+    {
+      "item": "atomicembers:gem_radiant"
+    },
+    {
+      "tag": "forge:ingots/iron"
+    },
+    {
+      "tag": "forge:ingots/iron"
+    },
+    {
+      "tag": "forge:ingots/silver"
+    }
+  ],
+  "output": {
+    "item": "atomicembers:radiant_tyrfing"
+  },
+  "tablet": {
+    "item": "embers:tyrfing"
+  }
+}

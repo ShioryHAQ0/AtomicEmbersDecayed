@@ -1,0 +1,6 @@
+{
+  "fluid": "embers:flowing_molten_uranium",
+  "radiation_per_bucket": 2.7E-5,
+  "reactivity": 0.0,
+  "specific_heat_capacity": 0.0
+}

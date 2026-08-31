@@ -1,0 +1,10 @@
+# Adapted from the Blockbench export for Forge's OBJ material loader.
+newmtl reactor_body
+map_Kd atomicembers:block/reactor/furnace_bar_16x64
+newmtl reactor_input
+map_Kd atomicembers:block/reactor/reactor_input
+newmtl reactor_output
+map_Kd atomicembers:block/reactor/reactor_output
+newmtl reactor_dawnstone
+map_Kd atomicembers:block/reactor/block_dawnstone_64x64
+newmtl none

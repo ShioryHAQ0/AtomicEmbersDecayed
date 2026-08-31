@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "tag": "forge:ingots/uranium_238"
+    },
+    "S": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "pattern": [
+    "II ",
+    "IS ",
+    " S "
+  ],
+  "result": {
+    "item": "atomicembers:axe_uranium_238"
+  },
+  "show_notification": true
+}

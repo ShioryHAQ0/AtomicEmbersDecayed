@@ -1,0 +1,13 @@
+{
+  "type": "embers:tool_augment",
+  "augment": "atomicembers:unquenchable",
+  "input": {
+    "item": "atomicembers:decay_heart"
+  },
+  "tool": {
+    "type": "embers:has_heat",
+    "base": {
+      "tag": "embers:augmentables"
+    }
+  }
+}

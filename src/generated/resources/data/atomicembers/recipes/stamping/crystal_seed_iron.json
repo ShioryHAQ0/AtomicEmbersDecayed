@@ -1,0 +1,16 @@
+{
+  "type": "embers:stamping",
+  "fluid": {
+    "amount": 100,
+    "fluid": "atomicembers:radiance"
+  },
+  "input": {
+    "tag": "forge:storage_blocks/iron"
+  },
+  "output": {
+    "item": "embers:iron_crystal_seed"
+  },
+  "stamp": {
+    "item": "embers:ingot_stamp"
+  }
+}

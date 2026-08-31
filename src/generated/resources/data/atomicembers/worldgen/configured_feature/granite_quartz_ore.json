@@ -1,0 +1,16 @@
+{
+  "type": "atomicembers:granite_quartz",
+  "config": {
+    "attempts": 96,
+    "min_y": 1,
+    "max_y": 79,
+    "ore": {
+      "discard_chance_on_air_exposure": 0.0,
+      "size": 18,
+      "targets": [{
+        "state": { "Name": "atomicembers:ore_quartz_granite" },
+        "target": { "block": "minecraft:granite", "predicate_type": "minecraft:block_match" }
+      }]
+    }
+  }
+}

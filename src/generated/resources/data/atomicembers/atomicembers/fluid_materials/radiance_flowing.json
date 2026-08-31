@@ -1,0 +1,6 @@
+{
+  "fluid": "atomicembers:radiance_flowing",
+  "radiation_per_bucket": 0.0,
+  "reactivity": 0.0,
+  "specific_heat_capacity": 0.0
+}

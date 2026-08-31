@@ -1,0 +1,16 @@
+.gradle/
+.gradle-user-home/
+.jdk/
+.idea/
+build/
+out/
+run/
+run-data/
+logs/
+gradle-help.*.log
+assets/
+src/generated/resources/.cache/
+*.iml
+
+# Reference dependencies and extracted upstream source are local development inputs.
+libs/reference/

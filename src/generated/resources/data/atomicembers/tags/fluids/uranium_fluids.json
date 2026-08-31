@@ -1,0 +1,12 @@
+{
+  "values": [
+    "atomicembers:uranium_238",
+    "atomicembers:uranium_238_flowing",
+    "atomicembers:pre_enriched_uranium",
+    "atomicembers:pre_enriched_uranium_flowing",
+    "atomicembers:enriched_uranium",
+    "atomicembers:enriched_uranium_flowing",
+    "embers:molten_uranium",
+    "embers:flowing_molten_uranium"
+  ]
+}

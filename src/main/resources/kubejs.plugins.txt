@@ -1,0 +1,1 @@
+com.shiory.atomicembers.compat.kubejs.AtomicEmbersKubeJSPlugin atomicembers

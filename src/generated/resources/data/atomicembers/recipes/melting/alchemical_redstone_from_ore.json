@@ -1,0 +1,14 @@
+{
+  "type": "embers:melting",
+  "bonus": {
+    "amount": 16,
+    "fluid": "embers:molten_uranium"
+  },
+  "input": {
+    "tag": "forge:ores/redstone"
+  },
+  "output": {
+    "amount": 1008,
+    "fluid": "atomicembers:alchemical_redstone"
+  }
+}

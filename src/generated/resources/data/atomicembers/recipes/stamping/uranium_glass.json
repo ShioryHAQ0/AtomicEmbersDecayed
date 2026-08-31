@@ -1,0 +1,14 @@
+{
+  "type": "embers:stamping",
+  "fluid": {
+    "amount": 4,
+    "fluid": "embers:molten_uranium"
+  },
+  "input": {
+    "tag": "forge:sand"
+  },
+  "output": {
+    "item": "atomicembers:glass_uranium"
+  },
+  "stamp": []
+}

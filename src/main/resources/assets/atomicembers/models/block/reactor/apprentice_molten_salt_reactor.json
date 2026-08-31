@@ -1,0 +1,5 @@
+{
+  "loader": "forge:obj",
+  "model": "atomicembers:models/block/reactor/apprentice_molten_salt_reactor.obj",
+  "flip_v": true
+}

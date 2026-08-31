@@ -1,0 +1,43 @@
+{
+  "type": "embers:alchemy",
+  "aspects": [
+    {
+      "tag": "embers:aspectus/copper"
+    },
+    {
+      "tag": "embers:aspectus/iron"
+    },
+    {
+      "tag": "embers:aspectus/lead"
+    },
+    {
+      "tag": "embers:aspectus/silver"
+    },
+    {
+      "tag": "embers:aspectus/dawnstone"
+    },
+    {
+      "tag": "embers:aspectus/uranium"
+    }
+  ],
+  "inputs": [
+    {
+      "item": "embers:ember_cartridge"
+    },
+    {
+      "item": "atomicembers:gem_radiant"
+    },
+    {
+      "item": "embers:ember_cartridge"
+    },
+    {
+      "tag": "forge:dyes/pink"
+    }
+  ],
+  "output": {
+    "item": "atomicembers:radiant_amulet"
+  },
+  "tablet": {
+    "item": "embers:ember_amulet"
+  }
+}

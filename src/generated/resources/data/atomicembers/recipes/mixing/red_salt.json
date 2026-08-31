@@ -1,0 +1,17 @@
+{
+  "type": "embers:mixing",
+  "inputs": [
+    {
+      "amount": 1,
+      "fluid": "atomicembers:enriched_uranium"
+    },
+    {
+      "amount": 1,
+      "fluid": "atomicembers:alchemical_redstone"
+    }
+  ],
+  "output": {
+    "amount": 2,
+    "fluid": "atomicembers:red_salt"
+  }
+}

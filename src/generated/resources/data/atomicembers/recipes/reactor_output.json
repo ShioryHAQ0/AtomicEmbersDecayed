@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "atomicembers:reactor_input"
+    }
+  ],
+  "result": {
+    "item": "atomicembers:reactor_output"
+  }
+}

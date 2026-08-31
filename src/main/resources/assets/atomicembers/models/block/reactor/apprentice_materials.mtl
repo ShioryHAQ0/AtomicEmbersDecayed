@@ -1,0 +1,13 @@
+newmtl reactor_body
+map_Kd atomicembers:block/apprentices_reactor/sheetmetal_black_64x64
+
+newmtl reactor_input
+map_Kd atomicembers:block/apprentices_reactor/reactor_input
+
+newmtl reactor_output
+map_Kd atomicembers:block/apprentices_reactor/reactor_output
+
+newmtl reactor_dawnstone
+map_Kd atomicembers:block/apprentices_reactor/sheetmetal_black_64x64
+
+newmtl none

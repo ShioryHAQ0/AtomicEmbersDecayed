@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "atomicembers:uranium_vein",
+    "atomicembers:granite_quartz_ore"
+  ],
+  "step": "underground_ores"
+}

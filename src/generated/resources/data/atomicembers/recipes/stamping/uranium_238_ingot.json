@@ -1,0 +1,13 @@
+{
+  "type": "embers:stamping",
+  "fluid": {
+    "amount": 90,
+    "fluid": "atomicembers:uranium_238"
+  },
+  "output": {
+    "item": "atomicembers:ingot_uranium_238"
+  },
+  "stamp": {
+    "item": "embers:ingot_stamp"
+  }
+}

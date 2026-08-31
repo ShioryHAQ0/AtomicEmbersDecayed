@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "embers:block/catalytic_plug",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "embers:block/catalytic_plug",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "embers:block/catalytic_plug",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "embers:block/catalytic_plug",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "embers:block/catalytic_plug"
+    },
+    "facing=west": {
+      "model": "embers:block/catalytic_plug",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

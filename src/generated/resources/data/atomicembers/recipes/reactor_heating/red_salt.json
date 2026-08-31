@@ -1,0 +1,12 @@
+{
+  "type": "atomicembers:reactor_heating",
+  "input": {
+    "amount": 1000,
+    "fluid": "atomicembers:red_salt"
+  },
+  "output": {
+    "amount": 1000,
+    "fluid": "atomicembers:hot_red_salt"
+  },
+  "priority": 100
+}

@@ -1,0 +1,10 @@
+{
+  "type": "embers:melting",
+  "input": {
+    "item": "minecraft:redstone"
+  },
+  "output": {
+    "amount": 144,
+    "fluid": "atomicembers:alchemical_redstone"
+  }
+}

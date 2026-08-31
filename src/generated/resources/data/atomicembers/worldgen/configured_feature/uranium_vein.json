@@ -1,0 +1,21 @@
+{
+  "type": "atomicembers:compound_ore",
+  "config": {
+    "core": {
+      "discard_chance_on_air_exposure": 0.0,
+      "size": 16,
+      "targets": [{
+        "state": { "Name": "atomicembers:ore_uranium" },
+        "target": { "block": "minecraft:granite", "predicate_type": "minecraft:block_match" }
+      }]
+    },
+    "host": {
+      "discard_chance_on_air_exposure": 0.0,
+      "size": 32,
+      "targets": [{
+        "state": { "Name": "minecraft:granite" },
+        "target": { "predicate_type": "minecraft:tag_match", "tag": "minecraft:base_stone_overworld" }
+      }]
+    }
+  }
+}

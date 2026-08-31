@@ -1,0 +1,16 @@
+{
+  "type": "embers:tool_augment",
+  "augment": "atomicembers:radiation_protection",
+  "input": {
+    "item": "atomicembers:plate_uranium_238"
+  },
+  "tool": {
+    "type": "embers:has_augment",
+    "augment": "atomicembers:radiation_protection",
+    "base": {
+      "tag": "embers:augmentables/armors"
+    },
+    "inverted": true,
+    "level": 1
+  }
+}
